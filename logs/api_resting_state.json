@@ -1,0 +1,170 @@
+[
+    {
+        "Time (3H Steps)": "18:00 (17 Jan)",
+        "No_Policy": 409.5,
+        "Transport_Only": 360.9,
+        "Industry_Only": 377.1,
+        "Combined_Action": 319.1
+    },
+    {
+        "Time (3H Steps)": "21:00 (17 Jan)",
+        "No_Policy": 418.4,
+        "Transport_Only": 368.2,
+        "Industry_Only": 384.9,
+        "Combined_Action": 326.3
+    },
+    {
+        "Time (3H Steps)": "00:00 (18 Jan)",
+        "No_Policy": 407.4,
+        "Transport_Only": 358.1,
+        "Industry_Only": 374.6,
+        "Combined_Action": 318.0
+    },
+    {
+        "Time (3H Steps)": "03:00 (18 Jan)",
+        "No_Policy": 400.3,
+        "Transport_Only": 352.1,
+        "Industry_Only": 368.1,
+        "Combined_Action": 312.4
+    },
+    {
+        "Time (3H Steps)": "06:00 (18 Jan)",
+        "No_Policy": 402.1,
+        "Transport_Only": 354.0,
+        "Industry_Only": 370.0,
+        "Combined_Action": 313.6
+    },
+    {
+        "Time (3H Steps)": "09:00 (18 Jan)",
+        "No_Policy": 395.7,
+        "Transport_Only": 348.0,
+        "Industry_Only": 363.9,
+        "Combined_Action": 308.9
+    },
+    {
+        "Time (3H Steps)": "12:00 (18 Jan)",
+        "No_Policy": 373.7,
+        "Transport_Only": 328.8,
+        "Industry_Only": 343.7,
+        "Combined_Action": 291.5
+    },
+    {
+        "Time (3H Steps)": "15:00 (18 Jan)",
+        "No_Policy": 375.4,
+        "Transport_Only": 330.2,
+        "Industry_Only": 345.3,
+        "Combined_Action": 293.0
+    },
+    {
+        "Time (3H Steps)": "18:00 (18 Jan)",
+        "No_Policy": 393.0,
+        "Transport_Only": 346.0,
+        "Industry_Only": 361.7,
+        "Combined_Action": 306.4
+    },
+    {
+        "Time (3H Steps)": "21:00 (18 Jan)",
+        "No_Policy": 409.0,
+        "Transport_Only": 360.2,
+        "Industry_Only": 376.5,
+        "Combined_Action": 318.8
+    },
+    {
+        "Time (3H Steps)": "00:00 (19 Jan)",
+        "No_Policy": 410.8,
+        "Transport_Only": 362.0,
+        "Industry_Only": 378.3,
+        "Combined_Action": 320.2
+    },
+    {
+        "Time (3H Steps)": "03:00 (19 Jan)",
+        "No_Policy": 398.8,
+        "Transport_Only": 350.7,
+        "Industry_Only": 366.8,
+        "Combined_Action": 311.3
+    },
+    {
+        "Time (3H Steps)": "06:00 (19 Jan)",
+        "No_Policy": 383.8,
+        "Transport_Only": 337.6,
+        "Industry_Only": 353.0,
+        "Combined_Action": 299.5
+    },
+    {
+        "Time (3H Steps)": "09:00 (19 Jan)",
+        "No_Policy": 377.1,
+        "Transport_Only": 331.7,
+        "Industry_Only": 346.9,
+        "Combined_Action": 294.3
+    },
+    {
+        "Time (3H Steps)": "12:00 (19 Jan)",
+        "No_Policy": 367.9,
+        "Transport_Only": 324.3,
+        "Industry_Only": 338.8,
+        "Combined_Action": 286.6
+    },
+    {
+        "Time (3H Steps)": "15:00 (19 Jan)",
+        "No_Policy": 357.9,
+        "Transport_Only": 313.5,
+        "Industry_Only": 328.3,
+        "Combined_Action": 280.1
+    },
+    {
+        "Time (3H Steps)": "18:00 (19 Jan)",
+        "No_Policy": 385.8,
+        "Transport_Only": 339.8,
+        "Industry_Only": 355.1,
+        "Combined_Action": 300.7
+    },
+    {
+        "Time (3H Steps)": "21:00 (19 Jan)",
+        "No_Policy": 407.8,
+        "Transport_Only": 359.9,
+        "Industry_Only": 375.9,
+        "Combined_Action": 317.4
+    },
+    {
+        "Time (3H Steps)": "00:00 (20 Jan)",
+        "No_Policy": 400.2,
+        "Transport_Only": 351.7,
+        "Industry_Only": 367.9,
+        "Combined_Action": 312.4
+    },
+    {
+        "Time (3H Steps)": "03:00 (20 Jan)",
+        "No_Policy": 398.4,
+        "Transport_Only": 350.5,
+        "Industry_Only": 366.4,
+        "Combined_Action": 310.8
+    },
+    {
+        "Time (3H Steps)": "06:00 (20 Jan)",
+        "No_Policy": 382.0,
+        "Transport_Only": 336.1,
+        "Industry_Only": 351.4,
+        "Combined_Action": 298.0
+    },
+    {
+        "Time (3H Steps)": "09:00 (20 Jan)",
+        "No_Policy": 369.5,
+        "Transport_Only": 325.0,
+        "Industry_Only": 339.8,
+        "Combined_Action": 288.4
+    },
+    {
+        "Time (3H Steps)": "12:00 (20 Jan)",
+        "No_Policy": 360.0,
+        "Transport_Only": 317.1,
+        "Industry_Only": 331.4,
+        "Combined_Action": 280.6
+    },
+    {
+        "Time (3H Steps)": "15:00 (20 Jan)",
+        "No_Policy": 371.3,
+        "Transport_Only": 327.3,
+        "Industry_Only": 342.0,
+        "Combined_Action": 289.2
+    }
+]
